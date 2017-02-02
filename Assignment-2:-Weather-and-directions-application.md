@@ -30,12 +30,12 @@ Destination address auto filling:
 
 Directions from source to destination using Google Maps Distance API
 
-https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/Assignment2/documents/Screenshot%20(6).png
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/Assignment2/documents/Screenshot%20(6).png)
 
 Weather at source and destination:
 there is some problem in loading weather from api. Will rectify it soon.
 
-https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/Assignment2/documents/Screenshot%20(7).png
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/Assignment2/documents/Screenshot%20(7).png)
 
 Registration form
 
