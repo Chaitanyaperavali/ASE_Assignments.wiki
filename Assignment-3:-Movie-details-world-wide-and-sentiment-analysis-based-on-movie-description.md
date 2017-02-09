@@ -38,10 +38,12 @@ FaceBook Login:
 Home page Screen shots based on different movie searches by user:
 
 1.
-![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20search%20all%20world%20wide.png)
-
-2.
 ![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20search.png)
+
+
+2. If movie name is not recognized, an error message will be displayed
+
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20search%20all%20world%20wide.png)
 
 3.
 ![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20serach.png)
