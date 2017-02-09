@@ -4,7 +4,7 @@ Select to go to each assignment wiki.
 
 1. Assignment2 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-2:-Weather-and-directions-application">Wiki page</a><br>
    <a href="https://github.com/Chaitanyaperavali/ASE_Assignments/tree/master/Assignment2">Source</a>
-2. Assignment3 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-3:-Weather-and-directions-application">Wiki page</a>
+2. Assignment3 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-3:-Movie-details-world-wide-and-sentiment-analysis-based-on-movie-description">Wiki page</a>
 <br><a href="https://github.com/Chaitanyaperavali/ASE_Assignments/tree/master/assignment3/source/clientside_mashup">Source</a>
    
 
