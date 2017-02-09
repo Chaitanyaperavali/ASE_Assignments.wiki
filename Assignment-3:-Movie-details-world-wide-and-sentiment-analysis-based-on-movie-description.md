@@ -24,3 +24,40 @@ login form validation:
 email validation:
 
 ![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/email%20validation.png)
+
+mobile version of login page
+
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/mobileversion.png)
+
+FaceBook Login:
+
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/facebooklogin.png)
+
+--> After logging in user will be taken to home page where he/she can see movies worldwide
+
+Home page Screen shots based on different movie searches by user:
+
+1.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20search%20all%20world%20wide.png)
+
+2.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20search.png)
+
+3.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20serach.png)
+
+--> When user clicks on any of the movie he will be taken to page where one can see respective movie details.
+--> User can also see over sentiment based on description of the movie.
+
+1.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20deails.png)
+
+2.Sentiment of the movie is shown in table
+
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20deatils3.png)
+
+3.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20deatils%20and%20sentiment.png)
+
+4.
+![](https://github.com/Chaitanyaperavali/ASE_Assignments/blob/master/assignment3/documention/movie%20details.png)
