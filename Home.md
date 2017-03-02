@@ -9,7 +9,8 @@ Select to go to each assignment wiki.
 3. Assignment4 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-4:-Text-to-Speech-Android-application">Wiki page</a>
 <br><a href="https://github.com/Chaitanyaperavali/ASE_Assignments/tree/master/Assignment4/source/ASE3">Source</a><br>
 4. Assignment5 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-5:-Geo-Location-and-Camera-Application">Wiki page</a><br>
-<a href="https://github.com/Chaitanyaperavali/ASE_Assignments/tree/master/Assignment5/source/ASE5">Source</a>
-
+<a href="https://github.com/Chaitanyaperavali/ASE_Assignments/tree/master/Assignment5/source/ASE5">Source</a><br>
+5. Assignment6 <a href = "https://github.com/Chaitanyaperavali/ASE_Assignments/wiki/Assignment-6:-Google-VR-video-player-with-spatial-audio-feature-and-Smartwatch-application">Wiki page</a> <br>
+<a href="">Source</a>
   
 
