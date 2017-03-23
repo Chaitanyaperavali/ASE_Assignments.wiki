@@ -1,0 +1,1 @@
+## This application provides API service which is a mashup of other two API services.
