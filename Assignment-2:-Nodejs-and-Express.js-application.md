@@ -1,7 +1,7 @@
 ## This application provides API service which is a mashup of other two API services.
 ### One is Watson sentiment analysis api and another one is Movie details api.
 
-##Screentshots of the restful service:
+## Screentshots of the restful service:
 
 ### 1. Movie details:
 
