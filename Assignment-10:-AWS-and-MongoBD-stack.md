@@ -1,0 +1,1 @@
+## This Application performs CRUD operations on MongoDB database. It is deployed on Amazon cloud platform.
